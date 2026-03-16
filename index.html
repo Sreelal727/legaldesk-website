@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LegalDesk AI — Run Your Entire Practice with AI</title>
+  <meta name="description" content="AI-powered practice management for Indian advocates. Manage cases, draft documents, track hearings, and bill clients — all from one place." />
+  <meta property="og:title" content="LegalDesk AI — Run Your Entire Practice with AI" />
+  <meta property="og:description" content="Cases, clients, documents, hearings, billing, drafting — all in one place. Your AI assistant that actually understands law." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9878;</text></svg>" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Segoe UI', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    html { scroll-behavior: smooth; }
+    details[open] summary svg { transform: rotate(180deg); }
+    .fade-in { animation: fadeIn 0.8s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body class="font-sans text-gray-900 antialiased">
+
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <div class="flex items-center gap-2">
+          <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-600 to-indigo-700 flex items-center justify-center">
+            <span class="text-white font-bold text-sm">&#9878;</span>
+          </div>
+          <span class="text-xl font-bold text-gray-900">LegalDesk AI</span>
+        </div>
+
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#features" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Features</a>
+          <a href="#pricing" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Pricing</a>
+          <a href="#testimonials" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Testimonials</a>
+          <a href="#faq" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">FAQ</a>
+          <a href="#pricing" class="inline-flex items-center px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 transition-all shadow-md hover:shadow-lg">
+            Start Free Trial
+          </a>
+        </div>
+
+        <button onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" class="md:hidden p-2 text-gray-600">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden py-4 border-t border-gray-100 space-y-3">
+        <a href="#features" class="block text-sm text-gray-600 py-2">Features</a>
+        <a href="#pricing" class="block text-sm text-gray-600 py-2">Pricing</a>
+        <a href="#testimonials" class="block text-sm text-gray-600 py-2">Testimonials</a>
+        <a href="#faq" class="block text-sm text-gray-600 py-2">FAQ</a>
+        <a href="#pricing" class="block text-center px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-blue-600 to-indigo-600">Start Free Trial</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="relative pt-32 pb-20 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-slate-50 via-blue-50/40 to-indigo-50/60"></div>
+    <div class="absolute top-20 right-0 w-96 h-96 rounded-full bg-blue-100/40 blur-3xl"></div>
+    <div class="absolute bottom-0 left-0 w-80 h-80 rounded-full bg-indigo-100/30 blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-4xl mx-auto text-center fade-in">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-50 border border-blue-100 text-blue-700 text-sm font-medium mb-8">
+          <span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
+          Trusted by 500+ advocates across India
+        </div>
+
+        <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold text-gray-900 leading-tight tracking-tight">
+          Run your
+          <span class="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent"> entire practice </span>
+          with AI
+        </h1>
+
+        <p class="mt-6 text-xl text-gray-600 leading-relaxed max-w-2xl mx-auto">
+          Cases, clients, documents, hearings, billing, drafting &mdash; all in one place.
+          Your AI assistant that actually understands law.
+        </p>
+
+        <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#pricing" class="inline-flex items-center px-8 py-4 rounded-full text-lg font-semibold text-white bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5">
+            Start 14-Day Free Trial
+            <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+          </a>
+          <a href="#features" class="inline-flex items-center px-8 py-4 rounded-full text-lg font-medium text-gray-700 bg-white border border-gray-200 hover:border-gray-300 transition-all shadow-sm hover:shadow">
+            See How It Works
+          </a>
+        </div>
+
+        <p class="mt-5 text-sm text-gray-500">No credit card required &middot; Cancel anytime &middot; Full access for 14 days</p>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="mt-20 max-w-5xl mx-auto relative fade-in">
+        <div class="bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden">
+          <div class="bg-gradient-to-r from-gray-800 to-gray-900 px-6 py-3 flex items-center gap-2">
+            <div class="w-3 h-3 rounded-full bg-red-400"></div>
+            <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+            <div class="w-3 h-3 rounded-full bg-green-400"></div>
+            <span class="ml-4 text-sm text-gray-400">LegalDesk AI &mdash; Dashboard</span>
+          </div>
+          <div class="p-8 bg-gradient-to-br from-gray-50 to-white">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+              <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
+                <div class="w-8 h-1.5 rounded-full bg-blue-500 mb-3"></div>
+                <p class="text-2xl font-bold text-gray-900">47</p>
+                <p class="text-xs text-gray-500 mt-1">Active Cases</p>
+              </div>
+              <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
+                <div class="w-8 h-1.5 rounded-full bg-amber-500 mb-3"></div>
+                <p class="text-2xl font-bold text-gray-900">12</p>
+                <p class="text-xs text-gray-500 mt-1">Upcoming Hearings</p>
+              </div>
+              <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
+                <div class="w-8 h-1.5 rounded-full bg-emerald-500 mb-3"></div>
+                <p class="text-2xl font-bold text-gray-900">&#8377;3.2L</p>
+                <p class="text-xs text-gray-500 mt-1">Pending Invoices</p>
+              </div>
+              <div class="bg-white rounded-xl p-4 border border-gray-100 shadow-sm">
+                <div class="w-8 h-1.5 rounded-full bg-purple-500 mb-3"></div>
+                <p class="text-2xl font-bold text-gray-900">234</p>
+                <p class="text-xs text-gray-500 mt-1">Documents</p>
+              </div>
+            </div>
+            <div class="bg-white rounded-xl border border-gray-100 p-4 shadow-sm">
+              <div class="flex items-center gap-3 mb-3">
+                <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center text-sm">&#129302;</div>
+                <span class="text-sm font-medium text-gray-700">AI Assistant</span>
+              </div>
+              <div class="bg-gray-50 rounded-lg p-3 text-sm text-gray-600">
+                <p class="mb-2"><span class="font-medium text-gray-800">You:</span> What's the next hearing for Sharma vs State?</p>
+                <p><span class="font-medium text-blue-600">AI:</span> The next hearing for <strong>OS/142/2024 &mdash; Sharma vs State of Karnataka</strong> is on <strong>22 Mar 2026</strong> before Hon'ble Justice Reddy at the District Court, Bangalore. Would you like me to send an update to the client?</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof Bar -->
+  <section class="py-12 bg-white border-y border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-center text-sm text-gray-500 mb-8">Used by advocates practicing in</p>
+      <div class="flex flex-wrap items-center justify-center gap-8 md:gap-16 text-gray-400">
+        <span class="text-sm font-medium tracking-wide uppercase">Supreme Court</span>
+        <span class="text-sm font-medium tracking-wide uppercase">High Courts</span>
+        <span class="text-sm font-medium tracking-wide uppercase">District Courts</span>
+        <span class="text-sm font-medium tracking-wide uppercase">Family Courts</span>
+        <span class="text-sm font-medium tracking-wide uppercase">Consumer Forums</span>
+        <span class="text-sm font-medium tracking-wide uppercase">Tribunals</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Statement -->
+  <section class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">
+        You studied law to fight for justice.<br>
+        <span class="text-gray-400">Not to drown in paperwork.</span>
+      </h2>
+      <p class="mt-6 text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto">
+        Between tracking hearing dates, drafting notices, managing client calls, and chasing payments &mdash;
+        the actual practice of law gets buried. We built LegalDesk AI so you can focus on what matters: your cases.
+      </p>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="py-20 bg-gradient-to-b from-gray-50 to-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">
+          Everything your practice needs. Nothing it doesn't.
+        </h2>
+        <p class="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
+          Built by people who understand how Indian law firms actually work.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+          <span class="text-3xl mb-4 block">&#129302;</span>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Your AI Legal Assistant</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Ask it anything &mdash; case status, next hearing, client details, or even "draft a cheque bounce notice for Rajesh Kumar." It knows your practice inside out.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+          <span class="text-3xl mb-4 block">&#128196;</span>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Draft Documents in Seconds</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Select a format, tell the AI what you need, and get a court-ready notice, petition, or affidavit. Export as Word or PDF with one click.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+          <span class="text-3xl mb-4 block">&#128269;</span>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Find Any Document Instantly</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">No more digging through files. Upload your documents once &mdash; the AI reads, understands, and lets you search them by meaning, not just keywords.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+          <span class="text-3xl mb-4 block">&#128197;</span>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Never Miss a Hearing Date</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">All your upcoming hearings, diary entries, and limitation deadlines in one place. Get reminders before things slip through the cracks.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+          <span class="text-3xl mb-4 block">&#9878;&#65039;</span>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Case Law at Your Fingertips</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Integrated with Indian Kanoon. Ask about any section, act, or legal principle &mdash; get relevant Supreme Court and High Court judgments right in the chat.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+          <span class="text-3xl mb-4 block">&#128176;</span>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Billing Made Simple</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Create GST invoices, track time entries, and send payment reminders to clients via WhatsApp. No more chasing payments manually.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+          <span class="text-3xl mb-4 block">&#128241;</span>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Update Clients via WhatsApp</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">One click to send hearing updates, document requests, or invoice reminders directly to your client's WhatsApp. Professional messages, zero effort.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300">
+          <span class="text-3xl mb-4 block">&#127963;&#65039;</span>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Format Library</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Upload your tried-and-tested court formats. The AI learns the structure and drafts new documents following the exact same style your court expects.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Up and running in 10 minutes</h2>
+        <p class="mt-4 text-lg text-gray-600">No training needed. No IT team required.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+        <div class="text-center">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white text-2xl font-bold flex items-center justify-center mx-auto mb-5 shadow-lg">1</div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Sign up & add your cases</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Enter your clients and cases &mdash; or just tell the AI and it creates them for you. "Add client Rajesh Kumar, phone 98765..." and done.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white text-2xl font-bold flex items-center justify-center mx-auto mb-5 shadow-lg">2</div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Upload your documents</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Upload your existing notices, petitions, judgments. The AI reads and understands every page so you can search by meaning, not file names.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white text-2xl font-bold flex items-center justify-center mx-auto mb-5 shadow-lg">3</div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Start asking, start drafting</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">Ask "When is the next hearing for the Sharma case?" or "Draft a Section 138 notice." The AI handles it all, using your own formats.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="py-20 bg-gradient-to-b from-gray-50 to-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Simple pricing. No hidden fees.</h2>
+        <p class="mt-4 text-lg text-gray-600">Start free for 14 days. Upgrade when you're ready.</p>
+
+        <!-- Billing Toggle -->
+        <div class="mt-8 inline-flex items-center bg-gray-100 rounded-full p-1">
+          <button onclick="setBilling('monthly')" id="btn-monthly" class="px-5 py-2 rounded-full text-sm font-medium transition-all bg-white text-gray-900 shadow-sm">
+            Monthly
+          </button>
+          <button onclick="setBilling('yearly')" id="btn-yearly" class="px-5 py-2 rounded-full text-sm font-medium transition-all text-gray-500 hover:text-gray-700">
+            Yearly <span class="text-emerald-600 font-semibold ml-1">Save 20%</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+
+        <!-- Solo Practitioner -->
+        <div class="relative bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden transition-all hover:shadow-lg">
+          <div class="bg-gradient-to-r from-blue-600 to-blue-700 px-6 py-6">
+            <h3 class="text-xl font-bold text-white">Solo Practitioner</h3>
+            <p class="text-white/80 text-sm mt-1">For independent advocates</p>
+          </div>
+          <div class="px-6 py-6">
+            <div class="flex items-baseline gap-1 mb-6">
+              <span class="text-4xl font-extrabold text-gray-900 price-tag" data-monthly="49" data-yearly="39">$49</span>
+              <span class="text-gray-500 text-sm">/ month</span>
+            </div>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">1 Advocate login</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Manage up to 50 active cases</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">AI legal assistant &mdash; ask anything</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Draft notices & petitions with AI</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Upload & search documents instantly</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Track hearing dates & deadlines</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Generate invoices with GST</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Case law research (Indian Kanoon)</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Export to DOCX & PDF</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">WhatsApp client updates</span></li>
+            </ul>
+            <a href="#" class="block w-full text-center py-3 rounded-xl text-sm font-semibold bg-gray-900 text-white hover:bg-gray-800 transition-all">Start Free Trial</a>
+          </div>
+        </div>
+
+        <!-- Chamber -->
+        <div class="relative bg-white rounded-2xl border border-amber-200 shadow-xl md:scale-105 overflow-hidden transition-all hover:shadow-2xl">
+          <div class="absolute top-0 right-0">
+            <div class="bg-gradient-to-r from-amber-500 to-orange-600 text-white text-xs font-bold px-4 py-1.5 rounded-bl-xl">Most Popular</div>
+          </div>
+          <div class="bg-gradient-to-r from-amber-500 to-orange-600 px-6 py-6">
+            <h3 class="text-xl font-bold text-white">Chamber</h3>
+            <p class="text-white/80 text-sm mt-1">For small & mid-size firms</p>
+          </div>
+          <div class="px-6 py-6">
+            <div class="flex items-baseline gap-1 mb-6">
+              <span class="text-4xl font-extrabold text-gray-900 price-tag" data-monthly="99" data-yearly="79">$99</span>
+              <span class="text-gray-500 text-sm">/ month</span>
+            </div>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Up to 5 Advocate logins</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Unlimited active cases</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><span class="text-blue-500 mt-0.5 text-xs">&#9733;</span><span class="text-blue-700 font-medium">Everything in Solo, plus:</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Role-based access (Senior / Junior / Clerk)</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Notice approval workflow</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Shared document library</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Format library &mdash; reuse court formats</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Diary & schedule management</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Limitation period tracker</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Priority email support</span></li>
+            </ul>
+            <a href="#" class="block w-full text-center py-3 rounded-xl text-sm font-semibold bg-gradient-to-r from-amber-500 to-orange-600 text-white hover:from-amber-600 hover:to-orange-700 shadow-md transition-all">Start Free Trial</a>
+          </div>
+        </div>
+
+        <!-- Legal House -->
+        <div class="relative bg-white rounded-2xl border border-gray-200 shadow-md overflow-hidden transition-all hover:shadow-lg">
+          <div class="absolute top-0 right-0">
+            <div class="bg-gradient-to-r from-emerald-600 to-teal-700 text-white text-xs font-bold px-4 py-1.5 rounded-bl-xl">Best Value</div>
+          </div>
+          <div class="bg-gradient-to-r from-emerald-600 to-teal-700 px-6 py-6">
+            <h3 class="text-xl font-bold text-white">Legal House</h3>
+            <p class="text-white/80 text-sm mt-1">For established law firms</p>
+          </div>
+          <div class="px-6 py-6">
+            <div class="flex items-baseline gap-1 mb-6">
+              <span class="text-4xl font-extrabold text-gray-900 price-tag" data-monthly="129" data-yearly="99">$129</span>
+              <span class="text-gray-500 text-sm">/ month</span>
+            </div>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Unlimited Advocate logins</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Unlimited cases & documents</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><span class="text-blue-500 mt-0.5 text-xs">&#9733;</span><span class="text-blue-700 font-medium">Everything in Chamber, plus:</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Multi-branch office support</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Advanced billing & time tracking</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Bulk document processing</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Custom format templates</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">eCourts / DCMS integration</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Audit trail & compliance reports</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Dedicated account manager</span></li>
+              <li class="flex items-start gap-2.5 text-sm"><svg class="w-4 h-4 text-emerald-500 mt-0.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" /></svg><span class="text-gray-700">Phone & WhatsApp support</span></li>
+            </ul>
+            <a href="#" class="block w-full text-center py-3 rounded-xl text-sm font-semibold bg-gray-900 text-white hover:bg-gray-800 transition-all">Start Free Trial</a>
+          </div>
+        </div>
+
+      </div>
+
+      <p class="text-center mt-8 text-sm text-gray-500">
+        All prices in USD. GST applicable for Indian billing. Volume discounts available for 10+ advocates.
+      </p>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Advocates love it. Their clients notice.</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+
+        <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+          <div class="flex gap-1 mb-4">
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+          </div>
+          <p class="text-sm text-gray-700 leading-relaxed mb-4 italic">&ldquo;I used to spend 2 hours every evening updating case files. Now I just ask the AI and everything is at my fingertips. My juniors love it too.&rdquo;</p>
+          <p class="text-sm font-semibold text-gray-900">Adv. Priya Sharma</p>
+          <p class="text-xs text-gray-500">District Court, Delhi</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+          <div class="flex gap-1 mb-4">
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+          </div>
+          <p class="text-sm text-gray-700 leading-relaxed mb-4 italic">&ldquo;The document drafting alone is worth it. I uploaded my notice formats and now the AI drafts them perfectly every time. Saved me lakhs in time.&rdquo;</p>
+          <p class="text-sm font-semibold text-gray-900">Adv. Karthik Rajan</p>
+          <p class="text-xs text-gray-500">High Court, Madras</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100">
+          <div class="flex gap-1 mb-4">
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+            <svg class="w-4 h-4 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" /></svg>
+          </div>
+          <p class="text-sm text-gray-700 leading-relaxed mb-4 italic">&ldquo;My clients are impressed when I send them WhatsApp updates right after hearings. They think I have a whole team, but it's just me and this tool.&rdquo;</p>
+          <p class="text-sm font-semibold text-gray-900">Adv. Meera Patel</p>
+          <p class="text-xs text-gray-500">Family Court, Ahmedabad</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="py-20 bg-gray-50">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 text-center mb-12">Common questions</h2>
+
+      <div class="space-y-4">
+
+        <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden">
+          <summary class="flex items-center justify-between p-5 cursor-pointer text-sm font-medium text-gray-900 hover:bg-gray-50 transition-colors">
+            Is my client data safe and confidential?
+            <svg class="w-5 h-5 text-gray-400 transition-transform flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">Absolutely. All data is encrypted and stored securely. We follow strict confidentiality standards. Your data is yours &mdash; we never share, sell, or access it for any purpose other than running your practice.</div>
+        </details>
+
+        <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden">
+          <summary class="flex items-center justify-between p-5 cursor-pointer text-sm font-medium text-gray-900 hover:bg-gray-50 transition-colors">
+            Do I need any technical knowledge to use this?
+            <svg class="w-5 h-5 text-gray-400 transition-transform flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">Not at all. If you can use WhatsApp, you can use LegalDesk AI. Just type what you need in plain English or Hindi &mdash; the AI understands. No training required.</div>
+        </details>
+
+        <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden">
+          <summary class="flex items-center justify-between p-5 cursor-pointer text-sm font-medium text-gray-900 hover:bg-gray-50 transition-colors">
+            Can I access it from my phone?
+            <svg class="w-5 h-5 text-gray-400 transition-transform flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">Yes! LegalDesk AI works on any device with a browser &mdash; your laptop, tablet, or phone. No app download needed. Access your practice from court, from home, or anywhere.</div>
+        </details>
+
+        <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden">
+          <summary class="flex items-center justify-between p-5 cursor-pointer text-sm font-medium text-gray-900 hover:bg-gray-50 transition-colors">
+            What if I have documents in regional languages?
+            <svg class="w-5 h-5 text-gray-400 transition-transform flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">Our AI can process documents in multiple Indian languages. Upload your Hindi, Tamil, Telugu, Kannada, or other regional language documents &mdash; the system handles them.</div>
+        </details>
+
+        <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden">
+          <summary class="flex items-center justify-between p-5 cursor-pointer text-sm font-medium text-gray-900 hover:bg-gray-50 transition-colors">
+            Can I try before I pay?
+            <svg class="w-5 h-5 text-gray-400 transition-transform flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">Yes! Every plan comes with a 14-day free trial with full access. No credit card required to start. Use it, see the difference, then decide.</div>
+        </details>
+
+        <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden">
+          <summary class="flex items-center justify-between p-5 cursor-pointer text-sm font-medium text-gray-900 hover:bg-gray-50 transition-colors">
+            What courts and jurisdictions does it support?
+            <svg class="w-5 h-5 text-gray-400 transition-transform flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">LegalDesk AI supports all Indian courts &mdash; Supreme Court, High Courts, District Courts, Family Courts, Consumer Forums, Tribunals, and more. The format library and case law research cover all jurisdictions.</div>
+        </details>
+
+        <details class="group bg-white rounded-xl border border-gray-200 overflow-hidden">
+          <summary class="flex items-center justify-between p-5 cursor-pointer text-sm font-medium text-gray-900 hover:bg-gray-50 transition-colors">
+            Can my clerk or junior also use it?
+            <svg class="w-5 h-5 text-gray-400 transition-transform flex-shrink-0 ml-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+          </summary>
+          <div class="px-5 pb-5 text-sm text-gray-600 leading-relaxed">Yes! The Chamber and Legal House plans support multiple logins with role-based access. Your senior advocates, juniors, and clerks each get appropriate access levels.</div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 bg-gradient-to-r from-blue-600 to-indigo-700">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold text-white">Your practice deserves better than spreadsheets and sticky notes.</h2>
+      <p class="mt-4 text-lg text-blue-100 max-w-2xl mx-auto">
+        Join 500+ advocates who've already made the switch. Start your free trial today &mdash; no credit card, no commitments.
+      </p>
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#pricing" class="inline-flex items-center px-8 py-4 rounded-full text-lg font-semibold text-blue-700 bg-white hover:bg-gray-50 transition-all shadow-lg hover:shadow-xl">
+          Start Free Trial
+          <svg class="ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+        </a>
+        <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-8 py-4 rounded-full text-lg font-medium text-white border-2 border-white/30 hover:bg-white/10 transition-all">
+          Talk to us on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-2 mb-4">
+            <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center">
+              <span class="text-white font-bold text-xs">&#9878;</span>
+            </div>
+            <span class="text-lg font-bold text-white">LegalDesk AI</span>
+          </div>
+          <p class="text-sm leading-relaxed max-w-md">AI-powered practice management built for Indian advocates. Manage cases, draft documents, track hearings, and bill clients &mdash; all from one place.</p>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-white mb-4">Product</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#features" class="hover:text-white transition-colors">Features</a></li>
+            <li><a href="#pricing" class="hover:text-white transition-colors">Pricing</a></li>
+            <li><a href="#testimonials" class="hover:text-white transition-colors">Testimonials</a></li>
+            <li><a href="#faq" class="hover:text-white transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-sm font-semibold text-white mb-4">Contact</h4>
+          <ul class="space-y-2 text-sm">
+            <li>support@legaldeskai.com</li>
+            <li>+91 98765 43210</li>
+            <li><a href="https://wa.me/919876543210" class="hover:text-white transition-colors">WhatsApp Support</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 pt-8 border-t border-gray-800 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-xs">&copy; 2026 LegalDesk AI. All rights reserved.</p>
+        <div class="flex items-center gap-6 text-xs">
+          <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+          <a href="#" class="hover:text-white transition-colors">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function setBilling(cycle) {
+      const tags = document.querySelectorAll('.price-tag');
+      const btnMonthly = document.getElementById('btn-monthly');
+      const btnYearly = document.getElementById('btn-yearly');
+
+      tags.forEach(tag => {
+        tag.textContent = '$' + tag.dataset[cycle];
+      });
+
+      if (cycle === 'monthly') {
+        btnMonthly.className = 'px-5 py-2 rounded-full text-sm font-medium transition-all bg-white text-gray-900 shadow-sm';
+        btnYearly.className = 'px-5 py-2 rounded-full text-sm font-medium transition-all text-gray-500 hover:text-gray-700';
+      } else {
+        btnYearly.className = 'px-5 py-2 rounded-full text-sm font-medium transition-all bg-white text-gray-900 shadow-sm';
+        btnMonthly.className = 'px-5 py-2 rounded-full text-sm font-medium transition-all text-gray-500 hover:text-gray-700';
+      }
+    }
+  </script>
+
+</body>
+</html>
